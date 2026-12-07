@@ -1,0 +1,1 @@
+My AI agent apologised three times, cited four papers that don't exist, and finished the task in eight seconds — then asked me to rate its confidence.
